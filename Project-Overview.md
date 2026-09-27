@@ -161,5 +161,5 @@ Start at the [documentation index](Documentation-Index).
 *   [Hardware Analysis](Hardware-Analysis) — pin map recovery, teardown evidence and open questions
 *   [Metering Reverse Engineering](Metering-Reverse-Engineering) — recovered HLW8112 transport, registers, formulas and implementation contract
 *   [Bench Notes](Bench-Notes) — chronological hardware-session evidence
-*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/9a0ae6856a95d4eb233ea07d32a13856b8fe48a0/analysis) — reproducible stock-firmware analysis tooling
-*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/9a0ae6856a95d4eb233ea07d32a13856b8fe48a0/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
+*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/d9d29d90a8ed0ffa29d3b49ed71ab3d33b72d16e/analysis) — reproducible stock-firmware analysis tooling
+*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/d9d29d90a8ed0ffa29d3b49ed71ab3d33b72d16e/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources

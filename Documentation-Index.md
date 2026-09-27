@@ -34,7 +34,9 @@ gaps: where a component or trace is unverified, the docs say so.
 | Follow real bench evidence chronologically | [Bench Notes](Bench-Notes) |
 | See planned work and deliberate non-goals | [Roadmap](Roadmap) |
 | Reproduce stock-firmware analysis | [analysis/README.md](Stock-Firmware-Analysis-Tools) |
-| Maintain the GitHub Wiki mirror | [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/9a0ae6856a95d4eb233ea07d32a13856b8fe48a0/docs/WIKI.md) |
+| Maintain the GitHub Wiki mirror | [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/d9d29d90a8ed0ffa29d3b49ed71ab3d33b72d16e/docs/WIKI.md) |
+| Cut and package firmware releases | [Releasing](https://github.com/danielbrownjr/DragonPWR/blob/d9d29d90a8ed0ffa29d3b49ed71ab3d33b72d16e/docs/RELEASING.md) |
+| Read the first release candidate notes | [0.0.1rc1](https://github.com/danielbrownjr/DragonPWR/blob/d9d29d90a8ed0ffa29d3b49ed71ab3d33b72d16e/docs/releases/0.0.1rc1.md) |
 
 ## Authority and chronology
 
