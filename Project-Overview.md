@@ -2,6 +2,8 @@
 
 # DragonPWR
 
+![DragonPWR mascot and wordmark](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/d7348b4b3b6f09aafc3bbdf6f2be8c2e198d64eb/docs/branding/dragonpwr-banner.png)
+
 Open firmware for the [BIGTREETECH Panda PWR](https://github.com/bigtreetech/PandaPWR),
 built on the shared [`dragon-core`](https://github.com/justinh-rahb/dragon-core)
 networking and printer-integration components.
@@ -161,5 +163,5 @@ Start at the [documentation index](Documentation-Index).
 *   [Hardware Analysis](Hardware-Analysis) — pin map recovery, teardown evidence and open questions
 *   [Metering Reverse Engineering](Metering-Reverse-Engineering) — recovered HLW8112 transport, registers, formulas and implementation contract
 *   [Bench Notes](Bench-Notes) — chronological hardware-session evidence
-*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/d9d29d90a8ed0ffa29d3b49ed71ab3d33b72d16e/analysis) — reproducible stock-firmware analysis tooling
-*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/d9d29d90a8ed0ffa29d3b49ed71ab3d33b72d16e/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
+*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/d7348b4b3b6f09aafc3bbdf6f2be8c2e198d64eb/analysis) — reproducible stock-firmware analysis tooling
+*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/d7348b4b3b6f09aafc3bbdf6f2be8c2e198d64eb/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
