@@ -26,6 +26,8 @@ gaps: where a component or trace is unverified, the docs say so.
 
 | Need | Canonical document |
 |---|---|
+| Set up native IDF and build either board | [Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/9541b026881625a0a3b8c1d093b696ab22df053f/docs/NATIVE_IDF.md) |
+| Compare IDF versions and inspect build evidence | [2026-11-18 native validation](https://github.com/danielbrownjr/DragonPWR/blob/9541b026881625a0a3b8c1d093b696ab22df053f/docs/validation/2026-11-18-native-idf.md) |
 | Install DragonPWR, back up stock, recover a unit | [Installation & Recovery](Installation-and-Recovery) |
 | Understand boot order and component boundaries | [Architecture](Architecture) |
 | Integrate against the HTTP surface | [API](API) |
@@ -34,9 +36,9 @@ gaps: where a component or trace is unverified, the docs say so.
 | Follow real bench evidence chronologically | [Bench Notes](Bench-Notes) |
 | See planned work and deliberate non-goals | [Roadmap](Roadmap) |
 | Reproduce stock-firmware analysis | [analysis/README.md](Stock-Firmware-Analysis-Tools) |
-| Maintain the GitHub Wiki mirror | [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/d7348b4b3b6f09aafc3bbdf6f2be8c2e198d64eb/docs/WIKI.md) |
-| Cut and package firmware releases | [Releasing](https://github.com/danielbrownjr/DragonPWR/blob/d7348b4b3b6f09aafc3bbdf6f2be8c2e198d64eb/docs/RELEASING.md) |
-| Read the first release candidate notes | [0.0.1rc1](https://github.com/danielbrownjr/DragonPWR/blob/d7348b4b3b6f09aafc3bbdf6f2be8c2e198d64eb/docs/releases/0.0.1rc1.md) |
+| Maintain the GitHub Wiki mirror | [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/9541b026881625a0a3b8c1d093b696ab22df053f/docs/WIKI.md) |
+| Cut and package firmware releases | [Releasing](https://github.com/danielbrownjr/DragonPWR/blob/9541b026881625a0a3b8c1d093b696ab22df053f/docs/RELEASING.md) |
+| Read the first release candidate notes | [0.0.1rc1](https://github.com/danielbrownjr/DragonPWR/blob/9541b026881625a0a3b8c1d093b696ab22df053f/docs/releases/0.0.1rc1.md) |
 
 ## Authority and chronology
 
