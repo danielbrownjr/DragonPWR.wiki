@@ -2,7 +2,7 @@
 
 # DragonPWR
 
-![DragonPWR mascot and wordmark](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/9541b026881625a0a3b8c1d093b696ab22df053f/docs/branding/dragonpwr-banner.png)
+![DragonPWR mascot and wordmark](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/d41f38567a87fef1ca40ba35f44c8efc403c5652/docs/branding/dragonpwr-banner.png)
 
 Open firmware for the [BIGTREETECH Panda PWR](https://github.com/bigtreetech/PandaPWR),
 built on the shared [`dragon-core`](https://github.com/justinh-rahb/dragon-core)
@@ -20,8 +20,8 @@ Read [docs/HARDWARE\_ANALYSIS.md](Hardware-Analysis) before you wire
 anything to mains.
 
 Once installed, the outlet is switched from `http://<device>/power`. The
-device's main page is the shared family UI, which has no DragonPWR dashboard
-yet; its Settings screen works.
+device's main page is the shared Dragon-family UI with a dedicated DragonPWR
+power-and-health dashboard and common setup/recovery interface.
 
 ## Hardware
 
@@ -120,8 +120,8 @@ If it still fails, the component manager's cache holds a CRLF checkout from an
 earlier fetch; clear it too.
 
 Native Linux setup and isolated C2/C3 builds are documented in
-[Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/9541b026881625a0a3b8c1d093b696ab22df053f/docs/NATIVE_IDF.md), including the
-[four-configuration compatibility matrix](https://github.com/danielbrownjr/DragonPWR/blob/9541b026881625a0a3b8c1d093b696ab22df053f/docs/validation/2026-11-18-native-idf.md).
+[Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/d41f38567a87fef1ca40ba35f44c8efc403c5652/docs/NATIVE_IDF.md), including the
+[four-configuration compatibility matrix](https://github.com/danielbrownjr/DragonPWR/blob/d41f38567a87fef1ca40ba35f44c8efc403c5652/docs/validation/2026-11-18-native-idf.md).
 
 ## Control token
 
@@ -167,5 +167,5 @@ Start at the [documentation index](Documentation-Index).
 *   [Hardware Analysis](Hardware-Analysis) — pin map recovery, teardown evidence and open questions
 *   [Metering Reverse Engineering](Metering-Reverse-Engineering) — recovered HLW8112 transport, registers, formulas and implementation contract
 *   [Bench Notes](Bench-Notes) — chronological hardware-session evidence
-*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/9541b026881625a0a3b8c1d093b696ab22df053f/analysis) — reproducible stock-firmware analysis tooling
-*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/9541b026881625a0a3b8c1d093b696ab22df053f/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
+*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/d41f38567a87fef1ca40ba35f44c8efc403c5652/analysis) — reproducible stock-firmware analysis tooling
+*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/d41f38567a87fef1ca40ba35f44c8efc403c5652/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
