@@ -27,19 +27,20 @@ gaps: where a component or trace is unverified, the docs say so.
 
 | Need | Canonical document |
 |---|---|
-| Set up native IDF and build either board | [Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/b5e22aef6dd757f57f95c3c77576c295866ff017/docs/NATIVE_IDF.md) |
-| Compare IDF versions and inspect build evidence | [2026-11-18 native validation](https://github.com/danielbrownjr/DragonPWR/blob/b5e22aef6dd757f57f95c3c77576c295866ff017/docs/validation/2026-11-18-native-idf.md) |
+| Set up native IDF and build either board | [Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/4df0b67a28a9efa73dd93fb2fddbf364618e78b6/docs/NATIVE_IDF.md) |
+| Compare IDF versions and inspect build evidence | [2026-11-18 native validation](https://github.com/danielbrownjr/DragonPWR/blob/4df0b67a28a9efa73dd93fb2fddbf364618e78b6/docs/validation/2026-11-18-native-idf.md) |
 | Install DragonPWR, back up stock, recover a unit | [Installation & Recovery](Installation-and-Recovery) |
 | Understand boot order and component boundaries | [Architecture](Architecture) |
 | Integrate against the HTTP surface | [API](API) |
 | See the hardware pin map and teardown evidence | [Hardware Analysis](Hardware-Analysis) |
 | Implement or review metering | [Metering Reverse Engineering](Metering-Reverse-Engineering) |
 | Follow real bench evidence chronologically | [Bench Notes](Bench-Notes) |
-| See planned work and deliberate non-goals | [Roadmap](Roadmap) |
+| See V1 planned work and deliberate non-goals | [V1 roadmap](Roadmap) |
+| Follow the separate provisional V2 planning track | [V2 roadmap](https://github.com/danielbrownjr/DragonPWR/blob/4df0b67a28a9efa73dd93fb2fddbf364618e78b6/docs/V2_ROADMAP.md) |
 | Reproduce stock-firmware analysis | [analysis/README.md](Stock-Firmware-Analysis-Tools) |
-| Maintain the GitHub Wiki mirror | [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/b5e22aef6dd757f57f95c3c77576c295866ff017/docs/WIKI.md) |
-| Cut and package firmware releases | [Releasing](https://github.com/danielbrownjr/DragonPWR/blob/b5e22aef6dd757f57f95c3c77576c295866ff017/docs/RELEASING.md) |
-| Read the first release candidate notes | [0.0.1rc1](https://github.com/danielbrownjr/DragonPWR/blob/b5e22aef6dd757f57f95c3c77576c295866ff017/docs/releases/0.0.1rc1.md) |
+| Maintain the GitHub Wiki mirror | [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/4df0b67a28a9efa73dd93fb2fddbf364618e78b6/docs/WIKI.md) |
+| Cut and package firmware releases | [Releasing](https://github.com/danielbrownjr/DragonPWR/blob/4df0b67a28a9efa73dd93fb2fddbf364618e78b6/docs/RELEASING.md) |
+| Read the first release candidate notes | [0.0.1rc1](https://github.com/danielbrownjr/DragonPWR/blob/4df0b67a28a9efa73dd93fb2fddbf364618e78b6/docs/releases/0.0.1rc1.md) |
 
 ## Authority and chronology
 
