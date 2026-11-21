@@ -2,7 +2,7 @@
 
 # DragonPWR
 
-![DragonPWR mascot and wordmark](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/058edbcb053942abab43e08efc00773bdaba97bc/docs/branding/dragonpwr-banner.png)
+![DragonPWR mascot and wordmark](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/b5e22aef6dd757f57f95c3c77576c295866ff017/docs/branding/dragonpwr-banner.png)
 
 Open firmware for the [BIGTREETECH Panda PWR](https://github.com/bigtreetech/PandaPWR),
 built on the shared [`dragon-core`](https://github.com/justinh-rahb/dragon-core)
@@ -120,8 +120,8 @@ If it still fails, the component manager's cache holds a CRLF checkout from an
 earlier fetch; clear it too.
 
 Native Linux setup and isolated C2/C3 builds are documented in
-[Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/058edbcb053942abab43e08efc00773bdaba97bc/docs/NATIVE_IDF.md), including the
-[four-configuration compatibility matrix](https://github.com/danielbrownjr/DragonPWR/blob/058edbcb053942abab43e08efc00773bdaba97bc/docs/validation/2026-11-18-native-idf.md).
+[Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/b5e22aef6dd757f57f95c3c77576c295866ff017/docs/NATIVE_IDF.md), including the
+[four-configuration compatibility matrix](https://github.com/danielbrownjr/DragonPWR/blob/b5e22aef6dd757f57f95c3c77576c295866ff017/docs/validation/2026-11-18-native-idf.md).
 
 ## Control token
 
@@ -167,5 +167,5 @@ Start at the [documentation index](Documentation-Index).
 *   [Hardware Analysis](Hardware-Analysis) — pin map recovery, teardown evidence and open questions
 *   [Metering Reverse Engineering](Metering-Reverse-Engineering) — recovered HLW8112 transport, registers, formulas and implementation contract
 *   [Bench Notes](Bench-Notes) — chronological hardware-session evidence
-*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/058edbcb053942abab43e08efc00773bdaba97bc/analysis) — reproducible stock-firmware analysis tooling
-*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/058edbcb053942abab43e08efc00773bdaba97bc/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
+*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/b5e22aef6dd757f57f95c3c77576c295866ff017/analysis) — reproducible stock-firmware analysis tooling
+*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/b5e22aef6dd757f57f95c3c77576c295866ff017/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
