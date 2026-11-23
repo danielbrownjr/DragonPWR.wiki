@@ -2,16 +2,19 @@
 
 # DragonPWR
 
-![DragonPWR mascot and wordmark](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/1af6c364c8ab8d599b5d9bde207e861a04312a20/docs/branding/dragonpwr-banner.png)
+![DragonPWR mascot and wordmark](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/docs/branding/dragonpwr-banner.png)
 
 Open firmware for the [BIGTREETECH Panda PWR](https://github.com/bigtreetech/PandaPWR),
 built on the shared [`dragon-core`](https://github.com/justinh-rahb/dragon-core)
 networking and printer-integration components.
 
-**Status: Phase 1 is bench-verified on a real unit.** The relay, USB1, the Bind
-button, the web UI, the control token and OTA from the browser all work. There
-is no metering and no printer integration yet - see the
-[roadmap](Roadmap).
+**Status:** The original ESP32-C2 (Panda PWR V1) has a bench-verified Phase 1
+baseline: relay, USB1, Bind button, web UI, control token and browser OTA.
+The separate **ESP32-C3 Panda PWR V2** has a software-only power-control model
+and an opt-in, human-monitored GPIO7 pulse experiment. Normal V2 outlet/USB
+switching remains **disabled and electrically unqualified**. Neither version
+has live metering or printer integration. See the [V1 roadmap](Roadmap)
+and [V2 power integration status](https://github.com/danielbrownjr/DragonPWR/blob/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/docs/V2_PWR_INTEGRATION.md).
 
 The pin map was reverse-engineered from BIGTREETECH's stock images. The outputs
 and the button are confirmed on a board. The metering IC is physically confirmed
@@ -19,11 +22,15 @@ as an HLW8112 from a teardown; GPIO6 is still physically unidentified.
 Read [docs/HARDWARE\_ANALYSIS.md](Hardware-Analysis) before you wire
 anything to mains.
 
-Once installed, the outlet is switched from `http://<device>/power`. The
-device's main page is the shared Dragon-family UI with a dedicated DragonPWR
-power-and-health dashboard and common setup/recovery interface.
+On V1, the outlet is switched from `http://<device>/power`. On V2 that
+page does **not** enable outlet switching. The main page is the shared
+Dragon-family status dashboard with common setup/recovery interfaces.
 
 ## Hardware
+
+The hardware details and commands in this and the following install, backup,
+build and recovery sections describe the original **ESP32-C2 V1**. Do not reuse its pin map, flash layout, commands or polarity
+assumptions on ESP32-C3 V2; see [V2 safe boot and recovery](https://github.com/danielbrownjr/DragonPWR/blob/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/docs/V2_SAFE_BOOT_RECOVERY.md).
 
 | | |
 |---|---|
@@ -120,8 +127,8 @@ If it still fails, the component manager's cache holds a CRLF checkout from an
 earlier fetch; clear it too.
 
 Native Linux setup and isolated C2/C3 builds are documented in
-[Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/1af6c364c8ab8d599b5d9bde207e861a04312a20/docs/NATIVE_IDF.md), including the
-[four-configuration compatibility matrix](https://github.com/danielbrownjr/DragonPWR/blob/1af6c364c8ab8d599b5d9bde207e861a04312a20/docs/validation/2026-11-18-native-idf.md).
+[Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/docs/NATIVE_IDF.md), including the
+[four-configuration compatibility matrix](https://github.com/danielbrownjr/DragonPWR/blob/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/docs/validation/2026-11-18-native-idf.md).
 
 ## Control token
 
@@ -152,7 +159,7 @@ stay readable. Clear it by posting `{"token":""}` with the current token.
 |---|---|
 | `main/` | `app_main` — brings the outputs up, then hands off to dragon-core |
 | `components/dp_board/` | The pin map, and the only place polarity is written down |
-| `components/dp_relay/` | Mains + USB1 outputs, safe boot state, restore policy |
+| `components/dp_relay/` | V1 mains/USB1 switching and restore; V2 inactive driver, software power model, timer service and unregistered lab-only GPIO7 candidate |
 | `components/dp_portal/` | Product API v2, stock-compatible routes, safety guards |
 | `analysis/` | Static-analysis tooling for the stock firmware, and the backup verifier |
 
@@ -161,11 +168,12 @@ stay readable. Clear it by posting `{"token":""}` with the current token.
 Start at the [documentation index](Documentation-Index).
 
 *   [Installation & Recovery](Installation-and-Recovery) — first install, stock backup/restore, OTA and rollback
-*   [Architecture](Architecture) — boot order, component ownership and safety boundaries
+*   [Architecture](Architecture) — target-specific boot order, component ownership and safety boundaries
+*   [V2 PWR integration](https://github.com/danielbrownjr/DragonPWR/blob/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/docs/V2_PWR_INTEGRATION.md) — merged #42/#43 software foundation, safety limits and remaining activation gates
 *   [API](API) — DragonPWR product routes, authentication and stock compatibility
 *   [Roadmap](Roadmap) — phases, the flash budget, and what is deliberately out of scope
 *   [Hardware Analysis](Hardware-Analysis) — pin map recovery, teardown evidence and open questions
 *   [Metering Reverse Engineering](Metering-Reverse-Engineering) — recovered HLW8112 transport, registers, formulas and implementation contract
 *   [Bench Notes](Bench-Notes) — chronological hardware-session evidence
-*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/1af6c364c8ab8d599b5d9bde207e861a04312a20/analysis) — reproducible stock-firmware analysis tooling
-*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/1af6c364c8ab8d599b5d9bde207e861a04312a20/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
+*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/analysis) — reproducible stock-firmware analysis tooling
+*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
