@@ -14,7 +14,7 @@ firmware testing; continuity measurements from here on belong to the spare.
 
 The spare cannot be resealed as it was: it has lost its touch protection, so it
 should not go back into service as a plug unless properly re-enclosed.
-Photographs by Daniel Brown are in [docs/images/hardware/](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/eb029bf0be12036ec33f8b8155e9a3940eebc69c/docs/images/hardware).
+Photographs by Daniel Brown are in [docs/images/hardware/](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/cc5fc96ba3af5824ea1c50f79c7dc7fc4b8b5e30/docs/images/hardware).
 
 **Identified by marking:**
 
