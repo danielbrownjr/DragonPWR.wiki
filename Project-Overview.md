@@ -2,7 +2,7 @@
 
 # DragonPWR
 
-![DragonPWR mascot and wordmark](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/docs/branding/dragonpwr-banner.png)
+![DragonPWR mascot and wordmark](https://raw.githubusercontent.com/danielbrownjr/DragonPWR/1f332a938a24a0bcaccabca336d3275bdbb50fa5/docs/branding/dragonpwr-banner.png)
 
 Open firmware for the [BIGTREETECH Panda PWR](https://github.com/bigtreetech/PandaPWR),
 built on the shared [`dragon-core`](https://github.com/justinh-rahb/dragon-core)
@@ -14,7 +14,7 @@ The separate **ESP32-C3 Panda PWR V2** has a software-only power-control model
 and an opt-in, human-monitored GPIO7 pulse experiment. Normal V2 outlet/USB
 switching remains **disabled and electrically unqualified**. Neither version
 has live metering or printer integration. See the [V1 roadmap](Roadmap)
-and [V2 power integration status](https://github.com/danielbrownjr/DragonPWR/blob/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/docs/V2_PWR_INTEGRATION.md).
+and [V2 power integration status](https://github.com/danielbrownjr/DragonPWR/blob/1f332a938a24a0bcaccabca336d3275bdbb50fa5/docs/V2_PWR_INTEGRATION.md).
 
 The pin map was reverse-engineered from BIGTREETECH's stock images. The outputs
 and the button are confirmed on a board. The metering IC is physically confirmed
@@ -30,7 +30,7 @@ Dragon-family status dashboard with common setup/recovery interfaces.
 
 The hardware details and commands in this and the following install, backup,
 build and recovery sections describe the original **ESP32-C2 V1**. Do not reuse its pin map, flash layout, commands or polarity
-assumptions on ESP32-C3 V2; see [V2 safe boot and recovery](https://github.com/danielbrownjr/DragonPWR/blob/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/docs/V2_SAFE_BOOT_RECOVERY.md).
+assumptions on ESP32-C3 V2; see [V2 safe boot and recovery](https://github.com/danielbrownjr/DragonPWR/blob/1f332a938a24a0bcaccabca336d3275bdbb50fa5/docs/V2_SAFE_BOOT_RECOVERY.md).
 
 | | |
 |---|---|
@@ -127,8 +127,8 @@ If it still fails, the component manager's cache holds a CRLF checkout from an
 earlier fetch; clear it too.
 
 Native Linux setup and isolated C2/C3 builds are documented in
-[Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/docs/NATIVE_IDF.md), including the
-[four-configuration compatibility matrix](https://github.com/danielbrownjr/DragonPWR/blob/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/docs/validation/2026-11-18-native-idf.md).
+[Native ESP-IDF development](https://github.com/danielbrownjr/DragonPWR/blob/1f332a938a24a0bcaccabca336d3275bdbb50fa5/docs/NATIVE_IDF.md), including the
+[four-configuration compatibility matrix](https://github.com/danielbrownjr/DragonPWR/blob/1f332a938a24a0bcaccabca336d3275bdbb50fa5/docs/validation/2026-11-18-native-idf.md).
 
 ## Control token
 
@@ -169,11 +169,11 @@ Start at the [documentation index](Documentation-Index).
 
 *   [Installation & Recovery](Installation-and-Recovery) — first install, stock backup/restore, OTA and rollback
 *   [Architecture](Architecture) — target-specific boot order, component ownership and safety boundaries
-*   [V2 PWR integration](https://github.com/danielbrownjr/DragonPWR/blob/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/docs/V2_PWR_INTEGRATION.md) — merged #42/#43 software foundation, safety limits and remaining activation gates
+*   [V2 PWR integration](https://github.com/danielbrownjr/DragonPWR/blob/1f332a938a24a0bcaccabca336d3275bdbb50fa5/docs/V2_PWR_INTEGRATION.md) — merged #42/#43 software foundation, safety limits and remaining activation gates
 *   [API](API) — DragonPWR product routes, authentication and stock compatibility
 *   [Roadmap](Roadmap) — phases, the flash budget, and what is deliberately out of scope
 *   [Hardware Analysis](Hardware-Analysis) — pin map recovery, teardown evidence and open questions
 *   [Metering Reverse Engineering](Metering-Reverse-Engineering) — recovered HLW8112 transport, registers, formulas and implementation contract
 *   [Bench Notes](Bench-Notes) — chronological hardware-session evidence
-*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/analysis) — reproducible stock-firmware analysis tooling
-*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
+*   [analysis/](https://github.com/danielbrownjr/DragonPWR/tree/1f332a938a24a0bcaccabca336d3275bdbb50fa5/analysis) — reproducible stock-firmware analysis tooling
+*   [Wiki publishing](https://github.com/danielbrownjr/DragonPWR/blob/1f332a938a24a0bcaccabca336d3275bdbb50fa5/docs/WIKI.md) — how the GitHub Wiki is generated from these canonical sources
