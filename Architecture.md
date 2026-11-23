@@ -77,7 +77,7 @@ not evidence that an AC contact is open.
 Before activating a V2 service driver, resolve failed-OFF retry/escalation,
 provisioning-path reboot guards, centralized GPIO ownership, atomic maintenance
 holds and bounded lock waits. Reset during HIGH, loaded contacts and output
-feedback remain uncharacterized. See [V2 PWR integration](https://github.com/danielbrownjr/DragonPWR/blob/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/docs/V2_PWR_INTEGRATION.md).
+feedback remain uncharacterized. See [V2 PWR integration](https://github.com/danielbrownjr/DragonPWR/blob/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/docs/V2_PWR_INTEGRATION.md).
 
 The Phase 2 print-aware interlock does not exist yet. Today a normal command can
 still turn mains off while a printer is operating. The roadmap treats closing

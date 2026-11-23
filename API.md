@@ -211,4 +211,4 @@ The JSON body is `{"level":1,"duration_ms":250}`, accepting integer level
 blocks overlapping lab ownership. The response reports the commanded level
 and duration but `physical_ac_state: null`. This route is **not** a production
 power API or proof of safe reset/output isolation. See
-[V2 experimental switching](https://github.com/danielbrownjr/DragonPWR/blob/fb3e491594ea1ac98fcfbbd99de18b6a5e0d95d8/docs/V2_EXPERIMENTAL_SWITCHING.md).
+[V2 experimental switching](https://github.com/danielbrownjr/DragonPWR/blob/cbc86af4fbb024c076ea4d01d52243ff2ab7afb6/docs/V2_EXPERIMENTAL_SWITCHING.md).
